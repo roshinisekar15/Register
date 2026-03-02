@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Laro Aari Work Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Laro Aari Work Design Workshop 2026</h1>
+    <p class="intro">
+        This workshop helps students and designers learn traditional and modern Aari embroidery techniques.
+    </p>
+
+    <hr>
+
+    <h2>Event Information</h2>
+    <ul class="event-info">
+        <li><strong>Date:</strong> 15 April 2026</li>
+        <li><strong>Time:</strong> 9:30 AM – 3:30 PM</li>
+        <li><strong>Venue:</strong> Laro avenue</li>
+        <li><strong>Organizer:</strong>Laro Aari Style Threads Academy</li>
+    </ul>
+
+    <hr>
+
+    <h2>Registration Form</h2>
+
+    <form id="registrationForm">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Name:</label>
+            <input type="text" required>
+
+            <label>Email:</label>
+            <input type="email" required>
+
+            <label>Phone:</label>
+            <input type="tel" required>
+
+            <label>Date of Birth:</label>
+            <input type="date">
+
+            <label>Gender:</label>
+            <div class="radio-group">
+                <input type="radio" name="gender"> Female
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Other
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Workshop Selection</legend>
+
+            <label>Select Course:</label>
+            <select required>
+                <option value="">--Select--</option>
+                <option>Basic Aari Embroidery</option>
+                <option>Bridal Blouse Designing</option>
+                <option>Advanced Aari Techniques</option>
+                <option>Kids Dress Embroidery</option>
+                <option>Patry Dress Embroidery</option>
+                <option>Mugurtham vestishirt Embroidery</option>
+            </select>
+
+            <label>Mode:</label>
+            <div class="radio-group">
+                <input type="radio" name="mode" required> Offline
+                <input type="radio" name="mode"> Online
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Details</legend>
+
+            <label>College/Company:</label>
+            <input type="text">
+
+            <label>Upload Previous Work:</label>
+            <input type="file">
+
+            <label>Expectations:</label>
+            <textarea rows="4"></textarea>
+        </fieldset>
+
+        <div class="checkbox">
+            <input type="checkbox" required>
+            I confirm that the above details are correct.
+        </div>
+
+        <div class="buttons">
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear Form">
+        </div>
+
+    </form>
+
+    <!-- Popup Message -->
+    <div id="popup" class="popup">
+        <div class="popup-content">
+            <h3>Registration Successful!</h3>
+            <p>Thank you for registering for the workshop.</p>
+            <button onclick="closePopup()">OK</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Contact: Laroaaristylethreads@gmail.com</p>
+        <p>Help Desk: +91 9626696164</p>
+        <p>&copy; 2026 Laro Aari Style Threads. All Rights Reserved.</p>
+    </footer>
+
+<script>
+document.getElementById("registrationForm").addEventListener("submit", function(event) {
+    event.preventDefault();
+    document.getElementById("popup").style.display = "flex";
+});
+
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>
